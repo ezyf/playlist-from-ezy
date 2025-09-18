@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Playlist</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Comic+Neue:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+      <!-- LEFT SIDE -->
+      <div class="left-side">
+        <h1>Playlist</h1>
+        <p>Songs that remind me of you</p>
+      </div>
+      <!-- RIGHT SIDE -->
+      <div class="right-side">
+        <!-- Hidden radios -->
+        <input type="radio" name="slider" id="item-1" checked />
+        <input type="radio" name="slider" id="item-2" />
+        <input type="radio" name="slider" id="item-3" />
+        <input type="radio" name="slider" id="item-4" />
+        <input type="radio" name="slider" id="item-5" />
+
+        <!-- CARDS -->
+        <div class="cards">
+          <!-- Song 1: Seasons -->
+          <label class="card" for="item-1" id="song-1">
+            <img src="https://i.imgur.com/lcakoM4.jpeg" alt="Seasons" />
+          </label>
+          <!-- Song 2: ivy -->
+          <label class="card" for="item-2" id="song-2">
+            <img src="https://i.imgur.com/1WuYs5q.jpg" alt="ivy" />
+          </label>
+          <!-- Song 3: Daylight -->
+          <label class="card" for="item-3" id="song-3">
+            <img src="https://i.imgur.com/TqwKj1B.jpg" alt="Daylight" />
+          </label>
+          <!-- Song 4: Soft Spot -->
+          <label class="card" for="item-4" id="song-4">
+            <img src="soft spot.jpg" alt="Soft Spot by keshi" />
+          </label>
+          <!-- Song 5: About You -->
+          <label class="card" for="item-5" id="song-5">
+            <img src="https://i.imgur.com/gSSDzIH.jpeg" alt="About You" />
+          </label>
+        </div>
+
+        <!-- PLAYER -->
+        <div class="player">
+          <!-- SONG INFO 1: Seasons -->
+          <div class="song-info active" id="song-info-1">
+            <div class="title">Seasons</div>
+            <div class="song-details">
+              <span class="artist">Wave to Earth</span>
+              <span class="duration">4:16</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress"></div>
+            </div>
+            <div class="time-indicator">
+              <span class="elapsed"></span>
+              <span class="remaining"></span>
+            </div>
+          </div>
+          <!-- SONG INFO 2: ivy -->
+          <div class="song-info" id="song-info-2">
+            <div class="title">ivy</div>
+            <div class="song-details">
+              <span class="artist">Frank Ocean</span>
+              <span class="duration">4:10</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress"></div>
+            </div>
+            <div class="time-indicator">
+              <span class="elapsed"></span>
+              <span class="remaining"></span>
+            </div>
+          </div>
+          <!-- SONG INFO 3: Daylight -->
+          <div class="song-info" id="song-info-3">
+            <div class="title">Daylight</div>
+            <div class="song-details">
+              <span class="artist">Taylor Swift</span>
+              <span class="duration">4:45</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress"></div>
+            </div>
+            <div class="time-indicator">
+              <span class="elapsed"></span>
+              <span class="remaining"></span>
+            </div>
+          </div>
+          <!-- SONG INFO 4: Soft Spot -->
+          <div class="song-info" id="song-info-4">
+            <div class="title">Soft Spot</div>
+            <div class="song-details">
+              <span class="artist">keshi</span>
+              <span class="duration">4:00</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress"></div>
+            </div>
+            <div class="time-indicator">
+              <span class="elapsed"></span>
+              <span class="remaining"></span>
+            </div>
+          </div>
+          <!-- SONG INFO 5: About You -->
+          <div class="song-info" id="song-info-5">
+            <div class="title">About You</div>
+            <div class="song-details">
+              <span class="artist">The 1975</span>
+              <span class="duration">5:27</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress"></div>
+            </div>
+            <div class="time-indicator">
+              <span class="elapsed"></span>
+              <span class="remaining"></span>
+            </div>
+          </div>
+
+          <!-- PLAYER CONTROLS -->
+          <div class="controls">
+            <button id="prev">◁</button>
+            <button id="pause">▐▐</button>
+            <button id="next">▷</button>
+          </div>
+          <!-- EXTRA CONTROLS: Favorite Button Only -->
+          <div class="extra-controls">
+            <button id="favorite" class="favorite-btn">♡</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL (Using the provided pop-up content) -->
+    <div class="modal-overlay" id="notificationModal">
+      <div class="modal-content" id="modalContent">
+  <h2>ezy made you a playlist</h2>
+  <p>Hey, it’s for you.</p>
+  <button class="modal-close" onclick="closeModal()">Open Playlist</button>
+      </div>
+    </div>
+
+  <!-- AUDIO ELEMENTS FOR SONGS -->
+  <audio id="audio-1" src="wave to earth - seasons.mp3"></audio>
+  <audio id="audio-2" src="Frank Ocean - Ivy.mp3"></audio>
+  <audio id="audio-3" src="Taylor Swift - Daylight (Official Audio).mp3"></audio>
+  <audio id="audio-4" src="keshi - Soft Spot (Official Music Video).mp3"></audio>
+  <audio id="audio-5" src="The 1975 - About You (Official).mp3"></audio>
+
+  <!-- Link to external JS -->
+  <script src="scrpt.js"></script>
+  </body>
+</html>
